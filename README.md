@@ -25,8 +25,8 @@ I am a results-driven developer with a passion for building clean, scalable, and
 ---
 
 ### 📫 Connect with me:
-- **Upwork:** [[Your Profile Link Here](https://www.upwork.com/freelancers/~01c9738f0dcc35f5c0)]
-- **LinkedIn:** [[Your Profile Link Here](https://www.linkedin.com/in/oleh-alekseienko-b928ba174/)]
+- **Upwork:** [[My Profile Link Here](https://www.upwork.com/freelancers/~01c9738f0dcc35f5c0)]
+- **LinkedIn:** [[My Profile Link Here](https://www.linkedin.com/in/oleh-alekseienko-b928ba174/)]
 
 ---
 
